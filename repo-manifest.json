@@ -1,0 +1,118 @@
+{
+  "event": {
+    "name": "hack25",
+    "slug": "hack25",
+    "repo": "hack25",
+    "topics": [
+      "solution-centre",
+      "hack25",
+      "github",
+      "microsoft-azure",
+      "power-platform",
+      "python",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "collaboration",
+      "prototyping",
+      "challenge1",
+      "large-language-models",
+      "natural-language-processing",
+      "project-assurance",
+      "automation",
+      "evidence-management",
+      "assurance",
+      "llm"
+    ],
+    "technologies": [
+      "GitHub",
+      "Microsoft Azure",
+      "Power Platform",
+      "Python",
+      "Large Language Models",
+      "Natural Language Processing",
+      "HTML",
+      "JavaScript",
+      "D3.js",
+      "Microsoft Copilot",
+      "Microsoft Excel",
+      "Power Query",
+      "CSV",
+      "Data Analysis",
+      "Prompt Engineering",
+      "JSON",
+      "Power BI",
+      "ChatGPT",
+      "Word Documents",
+      "Ollama",
+      "DeepSeek-R1",
+      "LangChain",
+      "Streamlit",
+      "Tesseract OCR",
+      "Agentic AI",
+      "Email Automation",
+      "Data Visualisation",
+      "Data Analytics",
+      "Presentation",
+      "Video"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Risk Register Regulator: Agentic Review",
+      "challenge_description": "This challenge focuses on improving the effectiveness of project risk management by using agentic AI to automatically review risk registers, identify quality issues and opportunities, and prompt action. Teams are invited to design a prototype that applies AI personas to assess risk data, generate tailored and actionable feedback, and issue automated email nudges to relevant stakeholders. The approach aims to create a closed\u2011loop system that improves risk data quality, drives timely mitigation activity, and visualises change over time, enabling organisations to demonstrate tangible return on investment from automated risk assurance.",
+      "challenge_slug": "challenge3",
+      "team_name": "Risky",
+      "team_slug": "c",
+      "name": "hack25-risky",
+      "child_repo_path": "submissions/hack25-challenge3-c",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack25-risky.git",
+      "description": "Risky presented a concept prototype focused on applying agentic AI to proactively interrogate risk registers and surface actionable insights for regulators and delivery teams, emphasising clarity of narrative and decision support.",
+      "key_outcomes": "Expected to improve visibility of risk quality and priority, support earlier regulatory intervention, and reduce time spent manually interpreting complex risk registers.",
+      "important_files": [
+        {
+          "path": "Risky 3C Pitch PH25.pptx",
+          "purpose": "Pitch deck outlining the proposed agentic risk review concept, value proposition, and intended outcomes."
+        },
+        {
+          "path": "Risky 3C Pitch PH25.mp4",
+          "purpose": "Recorded pitch explaining the problem context, proposed solution, and expected benefits."
+        }
+      ],
+      "required_fields": {
+        "summary": "A concept design for an agentic AI regulator that reviews risk registers and highlights where attention and action are most needed.",
+        "problem": "Risk registers are often dense and hard to interpret, limiting their usefulness for regulators and senior stakeholders.",
+        "approach": "Use agentic AI to analyse risk registers and present clear, prioritised insights through a regulator\u2011focused lens.",
+        "deliverables": "A pitch deck and recorded presentation describing the proposed agentic risk review solution."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack25",
+        "challenge3",
+        "large-language-models",
+        "agentic-ai",
+        "presentation",
+        "video",
+        "risk-management",
+        "risk-register",
+        "assurance",
+        "automation",
+        "decision-support"
+      ],
+      "technologies": [
+        "Large Language Models",
+        "Agentic AI",
+        "Presentation",
+        "Video"
+      ],
+      "members": []
+    }
+  ]
+}
